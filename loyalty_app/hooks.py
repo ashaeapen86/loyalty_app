@@ -145,6 +145,18 @@ app_license = "mit"
 # 	}
 # }
 
+doc_events = {
+    "Sales Invoice": {
+        "on_submit": "loyalty_app.doc_events.loyalty.apply_loyalty_points"
+    },
+    "Purchase Invoice": {
+        "on_submit": "loyalty_app.doc_events.loyalty.apply_loyalty_points"
+    },
+    "Payment Entry": {
+        "on_submit": "loyalty_app.doc_events.loyalty.apply_loyalty_points"
+    }
+}
+
 # Scheduled Tasks
 # ---------------
 
